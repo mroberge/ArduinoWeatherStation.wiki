@@ -7,3 +7,5 @@ The OLED from Adafruit now works. It may run off of 3.3V, but I haven't tried ye
 The MPL11542 pressure sensor works easily using the example sketches and library from Adafruit. Temp and pressure seem accurate but needs testing. 5V or 3.3V; Uses I2C & Wire library; pins A4 & A5.
 
 The AM2302 humidity sensor works easily using the example sketches and library from Adafruit. Temp and humidity seem accurate, but it needs testing. When you breathe on it, it take a long time for humidity to decrease. 5V or 3.3V; Uses single digital pin (not Dallas One Wire)
+
+The SHT15 humidity sensor works great with a sketch from [http://bildr.org/2012/11/sht15-arduino/](http://bildr.org/2012/11/sht15-arduino/). Runs at 5V or 3.3V. Uses 2 pins.
