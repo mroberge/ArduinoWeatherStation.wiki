@@ -1,4 +1,9 @@
+I have gotten the Arduino Uno and Pro Mini 5V to work, but I can't get the Pro Mini 3.3V to work, even with a 3.3V FTDI cable. ???
+
 The LCD requires 5V; it will add some noise to the system if you try to power it from a USB port. 9V batteries don't have this problem. See the sketch SparkfunSerialLCD2-input.
 
+The OLED from Adafruit now works. It may run off of 3.3V, but I haven't tried yet. works with Adafruit_CharacterOLED sketch. When you start up, the display shows some nonsense characters that only disappear when you press reset.
 
-The OLED from Adafruit now works. It may run off of 3.3V, but I haven't tried yet. works with Adafruit_CharacterOLED sketch.
+The MPL11542 pressure sensor works easily using the example sketches and library from Adafruit. Temp and pressure seem accurate but needs testing.
+
+The AM2302 humidity sensor works easily using the example sketches and library from Adafruit. Temp and humidity seem accurate, but it needs testing. When you breathe on it, it take a long time for humidity to decrease.
